@@ -5,9 +5,8 @@ Xenia: https://github.com/xenia-canary/xenia-canary-releases/releases
 
 minecraft file: https://drive.google.com/file/d/1DoqKiLF9M2Cnzkh5fFPxBOk8fPiasFSL/view
 
-minecraft Versions: https://archive.org/download/Minecraft-Xbox360-TUs/Minecraft%20Xbox%20360%20Edition%20TUs/
-
-
+minecraft Versions: https://minecraft.fandom.com/wiki/Category:Xbox_360_Edition_versions
+(some versions might not work so be careful when finding them through other means)
 --------------------------------
 How To Install
 
